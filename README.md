@@ -2,8 +2,6 @@
 
 Uma Pokédex simples e bonita criada com **Vite**, **React** e **TypeScript** para demonstrar conceitos fundamentais do React em um workshop.
 
-![Demo da Pokédex](https://via.placeholder.com/800x400/f8f9fa/333?text=Pokédex+Demo)
-
 ## ✨ Funcionalidades
 
 - 📱 Interface simples e focada
@@ -12,14 +10,12 @@ Uma Pokédex simples e bonita criada com **Vite**, **React** e **TypeScript** pa
 - 🖼️ **Imagens grandes de artwork oficial** - muito mais impactantes
 - 📊 **Dados completos**: altura, peso, habilidades e stats
 - ⚡ Navegação simples com botões Anterior/Próximo
-- 🔗 Uma única request por pokémon (super eficiente)
 - 🏷️ TypeScript com comentários explicativos
-- 🎯 Código muito simples para iniciantes
 
 ## 🛠️ Tecnologias Utilizadas
 
 - **Vite** - Build tool moderna e rápida
-- **React 18** - Biblioteca para interfaces de usuário
+- **React** - Biblioteca para interfaces de usuário
 - **TypeScript** - JavaScript com tipagem estática
 - **PokéAPI** - API REST gratuita para dados de Pokémon
 - **CSS-in-JS** - Estilos inline para simplicidade
@@ -248,6 +244,16 @@ Agora é muito mais rápido:
 - **Carregamento instantâneo** entre pokémons
 - **Imagens grandes** mas que carregam rapidinho
 
+## 🌐 Links Interessantes da Apresentação
+
+- [**Eaglercraft**](https://eaglercraft.com/mc/1.8.8) - Minecraft rodando no navegador (incrível!)
+- [**Messenger Retro**](https://messenger.abeto.co/) - Jogo em 3D
+
+- [**PokéAPI**](https://pokeapi.co/#google_vignette) - A API que usamos neste projeto!
+- [**Primeiro Site da Web**](http://info.cern.ch/hypertext/WWW/TheProject.html) - O primeiro website da história (1991)
+
+- [**Web Design Museum**](https://www.webdesignmuseum.org/web-design-history?utm_source=chatgpt.com#google_vignette)
+
 ## 📖 Recursos de Aprendizado
 
 - [Documentação do React](https://react.dev/)
@@ -255,22 +261,8 @@ Agora é muito mais rápido:
 - [PokéAPI Documentation](https://pokeapi.co/)
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/)
 
-## 🤝 Contribuindo
-
-Este é um projeto educacional! Sinta-se livre para:
-
-1. Fazer fork do repositório
-2. Criar uma branch para sua feature
-3. Commit suas mudanças
-4. Abrir um Pull Request
-
-## 📄 Licença
-
-MIT License - veja o arquivo [LICENSE](LICENSE) para detalhes.
-
 ---
 
 **Feito com ❤️ para aprender React + TypeScript**
 
 > 💡 **Dica**: Use este projeto como base para seus próprios projetos React!
-# SemanaAcad-mica2025
